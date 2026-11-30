@@ -3,7 +3,8 @@
 **Business Analytics student · Future data analyst**
 
 <!-- Mission 3: put your photo on the line below. -->
-(Your photo goes here.)
+<img width="200" alt="IMG_6312" src="https://github.com/user-attachments/assets/fa65e8dd-b7a1-4609-a32d-bbc6829ad83b" />
+
 
 ## About me
 
