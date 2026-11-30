@@ -30,4 +30,4 @@ I am a junior at the University of Delaware studying Business Analytics, interes
 
 ## Contact
 
-- LinkedIn: (paste your LinkedIn link here, or delete this line)
+- LinkedIn: www.linkedin.com/in/effie-misiriotis
