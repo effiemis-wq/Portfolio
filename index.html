@@ -1,0 +1,1046 @@
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Effie Misiriotis | Business Analytics student at the University of Delaware with a concentration in Marketing and a minor in Applied AI for Business.">
+    <title>Effie Misiriotis | Business Analytics Portfolio</title>
+
+    <style>
+        :root {
+            --primary: #243e50;
+            --secondary: #52796f;
+            --background: #f5f7f8;
+            --surface: #ffffff;
+            --text: #334155;
+            --muted: #64748b;
+            --border: #dce4e8;
+            --accent-light: #e8f0ed;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: var(--background);
+            color: var(--text);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a {
+            color: var(--secondary);
+            text-decoration: none;
+        }
+
+        a:focus-visible {
+            outline: 3px solid var(--secondary);
+            outline-offset: 5px;
+        }
+
+        /* Navigation */
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1150px;
+            margin: auto;
+            padding: 24px 30px;
+            gap: 24px;
+        }
+
+        .brand {
+            font-size: 1.1rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            color: var(--primary);
+        }
+
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        .nav-links a {
+            color: var(--text);
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            color: var(--secondary);
+        }
+
+        /* Header */
+
+        header {
+            background: linear-gradient(135deg, #e8efed, #edf2f6);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .hero {
+            max-width: 1100px;
+            margin: auto;
+            padding: 80px 30px 90px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 60px;
+        }
+
+        .hero-text {
+            flex: 1;
+        }
+
+        .eyebrow {
+            color: var(--secondary);
+            font-size: 0.78rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 16px;
+        }
+
+        h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            color: var(--primary);
+            line-height: 1.15;
+            letter-spacing: -2px;
+            margin-bottom: 20px;
+        }
+
+        .headline {
+            font-size: 1.15rem;
+            color: var(--muted);
+            max-width: 650px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-top: 30px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 12px 24px;
+            border-radius: 7px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: background-color 0.2s, color 0.2s;
+        }
+
+        .button-primary {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        .button-primary:hover {
+            background-color: var(--secondary);
+        }
+
+        .button-secondary {
+            border: 1px solid var(--primary);
+            color: var(--primary);
+        }
+
+        .button-secondary:hover {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        .profile-photo {
+            width: 245px;
+            height: 285px;
+            object-fit: cover;
+            object-position: center;
+            border-radius: 18px;
+            border: 6px solid white;
+            box-shadow: 0 12px 35px rgba(36, 62, 80, 0.12);
+        }
+
+        /* Main layout */
+
+        main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 0 30px;
+        }
+
+        section {
+            padding: 55px 0;
+            border-bottom: 1px solid var(--border);
+            scroll-margin-top: 25px;
+        }
+
+        .section-label {
+            color: var(--secondary);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        h2 {
+            color: var(--primary);
+            font-size: 1.9rem;
+            letter-spacing: -0.7px;
+            margin-bottom: 26px;
+        }
+
+        h3 {
+            color: var(--primary);
+            font-size: 1.15rem;
+            line-height: 1.4;
+        }
+
+        .about-text {
+            max-width: 900px;
+            font-size: 1.05rem;
+            line-height: 1.9;
+        }
+
+        /* Experience */
+
+        .experience-list {
+            display: grid;
+            gap: 20px;
+        }
+
+        .experience-card {
+            background-color: var(--surface);
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--secondary);
+            border-radius: 10px;
+            padding: 26px 30px;
+        }
+
+        .experience-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 20px;
+            margin-bottom: 16px;
+        }
+
+        .organization {
+            color: var(--secondary);
+            font-weight: 600;
+            font-size: 0.95rem;
+            margin-top: 5px;
+        }
+
+        .metadata {
+            text-align: right;
+            font-size: 0.85rem;
+            color: var(--muted);
+            flex-shrink: 0;
+        }
+
+        .experience-card ul {
+            padding-left: 20px;
+        }
+
+        .experience-card li {
+            margin-bottom: 8px;
+            font-size: 0.95rem;
+        }
+
+        .experience-card li:last-child {
+            margin-bottom: 0;
+        }
+
+        .experience-card li::marker {
+            color: var(--secondary);
+        }
+
+        .subheading {
+            font-size: 1.3rem;
+            margin: 35px 0 20px;
+            color: var(--primary);
+        }
+
+        /* Education */
+
+        .education-card {
+            background-color: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 30px;
+        }
+
+        .education-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .education-details p {
+            margin-bottom: 7px;
+        }
+
+        .gpa {
+            display: inline-block;
+            background-color: var(--accent-light);
+            color: var(--primary);
+            padding: 7px 16px;
+            border-radius: 6px;
+            font-weight: 600;
+            margin-top: 10px;
+        }
+
+        .education-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .detail-card {
+            background-color: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 25px;
+        }
+
+        .detail-card h3 {
+            margin-bottom: 18px;
+        }
+
+        .detail-item + .detail-item {
+            border-top: 1px solid var(--border);
+            padding-top: 16px;
+            margin-top: 16px;
+        }
+
+        .detail-item strong {
+            display: block;
+            color: var(--primary);
+            font-size: 0.95rem;
+        }
+
+        .detail-item p {
+            font-size: 0.9rem;
+            margin-top: 5px;
+        }
+
+        .detail-date {
+            font-size: 0.82rem;
+            color: var(--muted);
+        }
+
+        /* Skills */
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 35px;
+        }
+
+        .skill-group h3 {
+            margin-bottom: 16px;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .tag {
+            background-color: var(--accent-light);
+            border: 1px solid #d4e3dc;
+            color: #365c51;
+            padding: 8px 15px;
+            border-radius: 6px;
+            font-size: 0.88rem;
+            font-weight: 500;
+        }
+
+        /* Projects */
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .project-card {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            min-height: 200px;
+            background-color: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 26px;
+            color: var(--text);
+            transition: transform 0.2s, box-shadow 0.2s,
+                        border-color 0.2s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(36, 62, 80, 0.09);
+            border-color: var(--secondary);
+        }
+
+        .project-number {
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: var(--secondary);
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+        }
+
+        .project-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+
+        .project-link {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            color: var(--secondary);
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-top: auto;
+        }
+
+        .arrow {
+            font-size: 1.3rem;
+        }
+
+        /* Contact */
+
+        #contact {
+            text-align: center;
+            border-bottom: none;
+            padding: 65px 0;
+        }
+
+        .linkedin-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            background-color: var(--primary);
+            color: white;
+            padding: 14px 25px;
+            border-radius: 7px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            transition: background-color 0.2s;
+        }
+
+        .linkedin-button:hover {
+            background-color: var(--secondary);
+        }
+
+        .linkedin-icon {
+            font-size: 1rem;
+            font-weight: 800;
+            border: 1px solid white;
+            border-radius: 3px;
+            padding: 0 4px;
+            line-height: 1.4;
+        }
+
+        /* Footer */
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background-color: var(--primary);
+            color: #e2e8f0;
+            font-size: 0.82rem;
+            letter-spacing: 0.5px;
+        }
+
+        /* Responsive layout */
+
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 16px;
+                padding: 20px;
+            }
+
+            .nav-links {
+                justify-content: center;
+                gap: 12px 20px;
+            }
+
+            .hero {
+                flex-direction: column-reverse;
+                text-align: center;
+                padding: 40px 24px 55px;
+                gap: 30px;
+            }
+
+            .profile-photo {
+                width: 190px;
+                height: 220px;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .headline {
+                font-size: 1rem;
+            }
+
+            main {
+                padding: 0 20px;
+            }
+
+            section {
+                padding: 38px 0;
+            }
+
+            h2 {
+                font-size: 1.65rem;
+            }
+
+            .experience-header,
+            .education-header {
+                flex-direction: column;
+                gap: 8px;
+            }
+
+            .metadata {
+                text-align: left;
+            }
+
+            .experience-card,
+            .education-card,
+            .detail-card {
+                padding: 22px;
+            }
+
+            .education-grid,
+            .skills-grid,
+            .project-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .project-card {
+                min-height: 160px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            * {
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+        <nav aria-label="Main navigation">
+            <a href="#" class="brand">EM.</a>
+
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#education">Education</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+
+        <div class="hero">
+            <div class="hero-text">
+                <p class="eyebrow">Business Analytics Portfolio</p>
+
+                <h1>Effie Misiriotis</h1>
+
+                <p class="headline">
+                    Business Analytics Student | Marketing &amp; Applied AI for Business
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="button button-primary">
+                        Explore My Projects
+                    </a>
+
+                    <a href="#contact" class="button button-secondary">
+                        Connect With Me
+                    </a>
+                </div>
+            </div>
+
+            <img
+                src="https://github.com/user-attachments/assets/fa65e8dd-b7a1-4609-a32d-bbc6829ad83b"
+                alt="Professional portrait of Effie Misiriotis"
+                class="profile-photo"
+            >
+        </div>
+    </header>
+
+    <main>
+
+        <!-- About Me -->
+
+        <section id="about">
+            <p class="section-label">01 / Introduction</p>
+            <h2>About Me</h2>
+
+            <p class="about-text">
+                I am a Business Analytics student at the University of Delaware's
+                Lerner College of Business &amp; Economics, pursuing a concentration
+                in Marketing and a minor in Applied AI for Business. Through my
+                professional experiences and campus involvement, I have developed
+                skills in analyzing data, identifying trends, and translating
+                findings into actionable business insights. My experience spans
+                data-driven reporting, marketing performance analysis, customer
+                engagement, and operational process improvement.
+            </p>
+        </section>
+
+        <!-- Experience -->
+
+        <section id="experience">
+            <p class="section-label">02 / Professional Background</p>
+            <h2>Experience</h2>
+
+            <div class="experience-list">
+
+                <article class="experience-card">
+                    <div class="experience-header">
+                        <div>
+                            <h3>Administrative / Clerical Support</h3>
+                            <p class="organization">
+                                CEEE Program | University of Delaware
+                            </p>
+                            <p>Work-Study Position</p>
+                        </div>
+
+                        <div class="metadata">
+                            <p>Feb 2025 – Present</p>
+                            <p>Newark, DE</p>
+                        </div>
+                    </div>
+
+                    <ul>
+                        <li>
+                            Perform weekly data entry, data management, and
+                            reconciliation of teacher evaluations to support
+                            program assessment and operational decision-making.
+                        </li>
+                        <li>
+                            Analyze teacher evaluation data across three key
+                            areas: engagement, instructional clarity, and
+                            learning outcomes.
+                        </li>
+                        <li>
+                            Support operational efficiency by preparing economic
+                            education materials for K-12 students in Delaware.
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="experience-card">
+                    <div class="experience-header">
+                        <div>
+                            <h3>Job Shadowing</h3>
+                            <p class="organization">
+                                International Foods &amp; Fragrances (IFF)
+                            </p>
+                            <p>Observational Learning Experience</p>
+                        </div>
+
+                        <div class="metadata">
+                            <p>July 2026</p>
+                            <p>Wilmington, DE</p>
+                        </div>
+                    </div>
+
+                    <ul>
+                        <li>
+                            Completed a four-hour job shadow with a Senior
+                            Marketing Director, gaining exposure to digital
+                            marketing operations and data-driven decision-making.
+                        </li>
+                        <li>
+                            Analyzed digital marketing metrics, including
+                            click-through rates and engagement, to understand
+                            campaign performance and optimization strategies.
+                        </li>
+                        <li>
+                            Explored campaign tracking, performance reporting,
+                            and data-driven marketing strategy.
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="experience-card">
+                    <div class="experience-header">
+                        <div>
+                            <h3>Sales Consultant</h3>
+                            <p class="organization">Jewels By Alex</p>
+                        </div>
+
+                        <div class="metadata">
+                            <p>Dec 2024 – Jan 2026</p>
+                            <p>Southampton, PA</p>
+                        </div>
+                    </div>
+
+                    <ul>
+                        <li>
+                            Delivered client-focused service by assessing
+                            customer preferences and recommending tailored products.
+                        </li>
+                        <li>
+                            Analyzed customer purchasing patterns and engagement
+                            trends to improve sales interactions and product
+                            presentation strategies.
+                        </li>
+                        <li>
+                            Assisted with custom orders, repairs, and post-purchase
+                            support while maintaining long-term client relationships.
+                        </li>
+                    </ul>
+                </article>
+
+            </div>
+
+            <h3 class="subheading">Leadership &amp; Campus Involvement</h3>
+
+            <div class="experience-list">
+
+                <article class="experience-card">
+                    <div class="experience-header">
+                        <div>
+                            <h3>Director of Operations</h3>
+                            <p class="organization">
+                                Lerner Student Advisory Board
+                            </p>
+                        </div>
+
+                        <div class="metadata">
+                            <p>Nov 2025 – Present</p>
+                            <p>Newark, DE</p>
+                        </div>
+                    </div>
+
+                    <ul>
+                        <li>
+                            Collect and synthesize feedback from 350+ Lerner
+                            students to identify trends and opportunities to
+                            improve academic and extracurricular operations.
+                        </li>
+                        <li>
+                            Translate findings into actionable recommendations
+                            and present insights during monthly meetings with
+                            the Dean and Deputy Dean.
+                        </li>
+                        <li>
+                            Collaborate with student leaders and administrators
+                            to identify process gaps and improve student
+                            engagement and satisfaction.
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="experience-card">
+                    <div class="experience-header">
+                        <div>
+                            <h3>Analyst</h3>
+                            <p class="organization">
+                                Blue Hen Data Analytics Club
+                            </p>
+                        </div>
+
+                        <div class="metadata">
+                            <p>Sep 2026 – Present</p>
+                            <p>Newark, DE</p>
+                        </div>
+                    </div>
+
+                    <ul>
+                        <li>
+                            Participate in project-based analytics initiatives
+                            to strengthen technical, critical thinking, and
+                            problem-solving skills.
+                        </li>
+                        <li>
+                            Engage with industry professionals to gain insights
+                            into data analytics, reporting, and business
+                            decision-making.
+                        </li>
+                        <li>
+                            Collaborate with peers to translate data findings
+                            into actionable business insights while strengthening
+                            analytical communication and leadership skills.
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="experience-card">
+                    <div class="experience-header">
+                        <div>
+                            <h3>Vice President, Social Media</h3>
+                            <p class="organization">
+                                Women in Business | University of Delaware
+                            </p>
+                        </div>
+
+                        <div class="metadata">
+                            <p>Feb 2025 – June 2026</p>
+                            <p>Newark, DE</p>
+                        </div>
+                    </div>
+
+                    <ul>
+                        <li>
+                            Monitored Instagram performance across 1,000+
+                            followers, tracking reach, interactions, engagement,
+                            and audience growth.
+                        </li>
+                        <li>
+                            Analyzed content performance to optimize posting
+                            schedules, content strategy, and audience engagement.
+                        </li>
+                        <li>
+                            Collaborated with 5+ executive board members on
+                            marketing campaigns, event promotion, and social
+                            media initiatives.
+                        </li>
+                    </ul>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Education -->
+
+        <section id="education">
+            <p class="section-label">03 / Academic Background</p>
+            <h2>Education</h2>
+
+            <article class="education-card">
+                <div class="education-header">
+                    <div>
+                        <h3>University of Delaware</h3>
+                        <p class="organization">
+                            Lerner College of Business &amp; Economics
+                        </p>
+                    </div>
+
+                    <div class="metadata">
+                        <p>Expected Graduation: May 2028</p>
+                        <p>Newark, DE</p>
+                    </div>
+                </div>
+
+                <div class="education-details">
+                    <p>
+                        <strong>Degree:</strong>
+                        Bachelor of Science in Business Analytics
+                    </p>
+
+                    <p>
+                        <strong>Concentration:</strong> Marketing
+                    </p>
+
+                    <p>
+                        <strong>Minor:</strong> Applied AI for Business
+                    </p>
+
+                    <span class="gpa">GPA: 3.83</span>
+                </div>
+            </article>
+
+            <div class="education-grid">
+
+                <article class="detail-card">
+                    <h3>Certifications</h3>
+
+                    <div class="detail-item">
+                        <strong>Google Data Analytics Certification</strong>
+                        <p>Coursera</p>
+                        <span class="detail-date">Issued 2026</span>
+                    </div>
+
+                    <div class="detail-item">
+                        <strong>LVMH Inside Program</strong>
+                        <p>
+                            Operations, Supply Chain, Retail &amp;
+                            Customer Experience
+                        </p>
+                        <span class="detail-date">Issued 2025</span>
+                    </div>
+                </article>
+
+                <article class="detail-card">
+                    <h3>Awards &amp; Scholarships</h3>
+
+                    <div class="detail-item">
+                        <strong>
+                            Howard H. &amp; Arlene M. Simon Endowed Scholarship
+                        </strong>
+
+                        <span class="detail-date">2026</span>
+
+                        <p>
+                            Awarded a renewable $2,000 annual scholarship
+                            recognizing excellence in business and commitment
+                            to community service.
+                        </p>
+                    </div>
+
+                    <div class="detail-item">
+                        <strong>Dean's List</strong>
+
+                        <p>
+                            Fall 2024, Spring 2025, Fall 2025, Spring 2026
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Skills -->
+
+        <section id="skills">
+            <p class="section-label">04 / Capabilities</p>
+            <h2>Skills</h2>
+
+            <div class="skills-grid">
+
+                <div class="skill-group">
+                    <h3>Technical Skills</h3>
+
+                    <div class="tags">
+                        <span class="tag">Microsoft Excel</span>
+                        <span class="tag">Excel Lookups</span>
+                        <span class="tag">Pivot Tables</span>
+                        <span class="tag">Tableau</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">RStudio</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Business &amp; Analytical Skills</h3>
+
+                    <div class="tags">
+                        <span class="tag">Data Analysis</span>
+                        <span class="tag">Data Visualization</span>
+                        <span class="tag">Reporting</span>
+                        <span class="tag">Process Improvement</span>
+                        <span class="tag">Data Management</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- My Projects -->
+
+        <section id="projects">
+            <p class="section-label">05 / Portfolio</p>
+            <h2>My Projects</h2>
+
+            <!--
+                Project descriptions are omitted because the résumé
+                does not identify the content of these specific projects.
+            -->
+
+            <div class="project-grid">
+
+                <a href="projects/project-1.md" class="project-card">
+                    <div>
+                        <p class="project-number">PROJECT 01</p>
+                        <h3>My First Project</h3>
+                    </div>
+
+                    <span class="project-link">
+                        View Project
+                        <span class="arrow" aria-hidden="true">&rarr;</span>
+                    </span>
+                </a>
+
+                <a href="projects/project-2.md" class="project-card">
+                    <div>
+                        <p class="project-number">PROJECT 02</p>
+                        <h3>My Second Project</h3>
+                    </div>
+
+                    <span class="project-link">
+                        View Project
+                        <span class="arrow" aria-hidden="true">&rarr;</span>
+                    </span>
+                </a>
+
+                <a href="projects/ml-project.md" class="project-card">
+                    <div>
+                        <p class="project-number">PROJECT 03</p>
+                        <h3>My Third Project</h3>
+                    </div>
+
+                    <span class="project-link">
+                        View Project
+                        <span class="arrow" aria-hidden="true">&rarr;</span>
+                    </span>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- Contact -->
+
+        <section id="contact">
+            <p class="section-label">06 / Connect</p>
+            <h2>Contact</h2>
+
+            <a
+                href="https://www.linkedin.com/in/effie-misiriotis"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="linkedin-button"
+            >
+                <span class="linkedin-icon" aria-hidden="true">in</span>
+                Connect on LinkedIn
+            </a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Effie Misiriotis | Business Analytics Portfolio</p>
+    </footer>
+
+</body>
+</html>
+```
