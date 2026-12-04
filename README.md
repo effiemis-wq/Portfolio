@@ -28,7 +28,7 @@ I am a junior at the University of Delaware studying Business Analytics, interes
 <!-- Mission 2: this link works once you create projects/project-1.md -->
 - [My first project](projects/project-1.md)
 - [My second project](projects/project-2.md)
-- [My third project](projects/project-3.html)
+- [My third project](projects/ml-project.md)
 
 ## Contact
 
